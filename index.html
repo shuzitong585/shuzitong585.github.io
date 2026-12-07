@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>考研词汇 · 四阶通关｜500 剧情 → 1500 阅读 → 2900 仿真</title>
+<meta name="description" content="考研英语词汇四阶通关合集：500 高频词剧情起步、1500 核心词阅读进阶、2900 核心词仿真冲刺，词根词缀 78 期全程穿插。四套独立入口，按一条路径走完。">
+<meta property="og:title" content="考研词汇 · 四阶通关">
+<meta property="og:description" content="492 词剧情起步 → 1500 词阅读进阶 → 2896 词仿真冲刺，词根 78 期全程穿插。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f3a5f'/%3E%3Ctext x='16' y='22' font-size='16' font-family='sans-serif' font-weight='700' fill='%23fff' text-anchor='middle'%3E研%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#faf8f5; --surface:#ffffff; --ink:#1f2a33; --muted:#6b7a86;
+    --line:#e6e0d6; --brand:#1f3a5f; --accent:#a66826; --accent-soft:#f4ece2;
+    --ok:#3c6e57; --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,"PingFang SC","Microsoft YaHei","Segoe UI",Roboto,sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.65; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+
+  header{border-bottom:1px solid var(--line);background:rgba(250,248,245,.92);backdrop-filter:blur(8px);position:sticky;top:0;z-index:9}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.02em;font-size:15px}
+  .logo .mark{width:30px;height:30px;border-radius:9px;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:15px}
+  .nav a{color:var(--muted);text-decoration:none;font-size:14px;margin-left:22px}
+  .nav a:hover{color:var(--accent)}
+
+  .hero{padding:56px 0 40px}
+  .eyebrow{display:inline-block;font-size:12px;letter-spacing:.14em;color:var(--accent);background:var(--accent-soft);padding:5px 12px;border-radius:999px;margin-bottom:18px}
+  h1{font-size:clamp(26px,4.2vw,40px);line-height:1.28;font-weight:750;letter-spacing:-.01em}
+  h1 em{font-style:normal;color:var(--accent)}
+  .lead{margin-top:16px;font-size:16px;color:var(--muted);max-width:62ch}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:32px}
+  .stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 16px}
+  .stat b{display:block;font-size:26px;font-weight:750;letter-spacing:-.02em}
+  .stat b small{font-size:13px;font-weight:500;color:var(--muted);margin-left:3px}
+  .stat span{font-size:13px;color:var(--muted)}
+
+  section{padding:44px 0}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:26px;flex-wrap:wrap}
+  .sec-head h2{font-size:22px;font-weight:700}
+  .sec-head p{font-size:13px;color:var(--muted)}
+
+  .path{position:relative;padding-left:34px}
+  .path::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--accent),var(--line))}
+  .step{position:relative;padding:0 0 30px}
+  .step:last-child{padding-bottom:0}
+  .step .dot{position:absolute;left:-34px;top:2px;width:24px;height:24px;border-radius:50%;background:var(--surface);border:2px solid var(--accent);color:var(--accent);font-size:12px;font-weight:700;display:grid;place-items:center}
+  .step.side .dot{border-style:dashed;color:var(--muted);border-color:var(--muted)}
+  .step .tag{font-size:11px;letter-spacing:.12em;color:var(--accent);font-weight:600}
+  .step .tag.mut{color:var(--muted)}
+  .step h3{font-size:17px;margin:4px 0 6px}
+  .step p{font-size:14px;color:var(--muted);max-width:66ch}
+  .step .meta{margin-top:8px;display:flex;flex-wrap:wrap;gap:8px}
+  .chip{font-size:12px;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:#7a4e1e}
+  .chip.grey{background:#f0f2f4;color:#5a6773}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;transition:.2s}
+  .card:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(31,58,95,.07);border-color:#d8cfc0}
+  .card .top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+  .card h3{font-size:18px;font-weight:700}
+  .card h3 small{display:block;font-size:12px;font-weight:500;color:var(--accent);letter-spacing:.08em;margin-top:3px}
+  .badge{font-size:11px;padding:3px 9px;border-radius:999px;background:#eef4ef;color:var(--ok);white-space:nowrap}
+  .badge.warn{background:#fbf1e4;color:#8a5a12}
+  .card p{font-size:14px;color:var(--muted);margin:12px 0 16px;flex:1}
+  .nums{display:flex;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+  .nums div b{display:block;font-size:19px;font-weight:700}
+  .nums div span{font-size:12px;color:var(--muted)}
+  .btns{display:flex;gap:10px}
+  .btn{flex:1;text-align:center;text-decoration:none;font-size:14px;font-weight:600;padding:10px 12px;border-radius:10px;transition:.18s}
+  .btn.primary{background:var(--brand);color:#fff}
+  .btn.primary:hover{background:#16304f}
+  .btn.ghost{border:1px solid var(--line);color:var(--brand);background:#fff}
+  .btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+
+  .notice{background:var(--surface);border:1px dashed #d9cdbb;border-radius:var(--radius);padding:22px 24px;font-size:13.5px;color:var(--muted)}
+  .notice b{color:var(--ink)}
+  .notice p+p{margin-top:10px}
+  .notice ul{margin:10px 0 0 18px}
+  .notice li{margin:4px 0}
+
+  .tip{margin-top:18px;font-size:13px;color:var(--muted);background:var(--accent-soft);border-radius:10px;padding:12px 14px}
+  .tip b{color:#7a4e1e}
+
+  footer{padding:36px 0 60px;color:#97a1a9;font-size:12.5px;border-top:1px solid var(--line);margin-top:30px}
+  footer p{margin:4px 0}
+
+  @media (max-width:820px){
+    .stats{grid-template-columns:1fr 1fr}
+    .grid{grid-template-columns:1fr}
+    .nav a{display:none}
+    section{padding:34px 0}
+    .hero{padding:40px 0 32px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo"><span class="mark">研</span>考研词汇 · 四阶通关</div>
+    <nav>
+      <a href="#path">学习路径</a>
+      <a href="#matrix">四套课程</a>
+      <a href="#notice">内容说明</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <span class="eyebrow">四阶合集 · 统一入口</span>
+    <h1>从剧情到仿真阅读，<br>按一条路把考研词刷完</h1>
+    <p class="lead">四套课程各管一段：先用故事建立手感，再用阅读巩固，最后进仿真语境冲刺；词根课全程当工具，遇到长词随时拆。不用自己判断先学哪个。</p>
+
+    <div class="stats">
+      <div class="stat"><b>4<small>套</small></b><span>课程系列</span></div>
+      <div class="stat"><b>203<small>单元</small></b><span>阅读单元合计</span></div>
+      <div class="stat"><b>6,090<small>题</small></b><span>闯关题合计</span></div>
+      <div class="stat"><b>2,896<small>词</small></b><span>单阶最高覆盖</span></div>
+    </div>
+  </div>
+
+  <section id="path">
+    <div class="sec-head">
+      <h2>学习路径</h2>
+      <p>按顺序走，每阶段也可独立开始</p>
+    </div>
+
+    <div class="path">
+      <div class="step">
+        <span class="dot">1</span>
+        <span class="tag">起步 · 建立手感</span>
+        <h3>500 高频词 · 剧情起步</h3>
+        <p>22 集连续剧情，目标词直接嵌在故事里，边读故事边认词。适合刚开始、需要一个能坚持的入口。</p>
+        <div class="meta"><span class="chip">492 词</span><span class="chip">22 集</span><span class="chip">660 题</span><span class="chip grey">约 22 天</span></div>
+      </div>
+
+      <div class="step">
+        <span class="dot">2</span>
+        <span class="tag">进阶 · 阅读中巩固</span>
+        <h3>1500 核心词 · 阅读进阶</h3>
+        <p>60 单元，每单元一篇原创阅读 + 25 词。先读懂段落，再用题目把词记牢，训练「在上下文里认词」。</p>
+        <div class="meta"><span class="chip">1,500 词</span><span class="chip">60 单元</span><span class="chip">1,800 题</span><span class="chip grey">约 60 天</span></div>
+      </div>
+
+      <div class="step side">
+        <span class="dot">＋</span>
+        <span class="tag mut">全程穿插 · 拆词工具</span>
+        <h3>词根词缀 · 拆解记忆</h3>
+        <p>78 期、1,060 个词条。每期一个词根，用比喻和「记忆绳」把同族词串起来。不占主线，遇到长词随时查。</p>
+        <div class="meta"><span class="chip">1,060 词条</span><span class="chip">78 期</span><span class="chip grey">按需使用</span></div>
+      </div>
+
+      <div class="step">
+        <span class="dot">3</span>
+        <span class="tag">冲刺 · 贴近考试</span>
+        <h3>2900 核心词 · 仿真冲刺</h3>
+        <p>121 单元，每单元一篇仿真语境阅读 + 30 题，覆盖阅读理解、词义搭配、熟词僻义与原文填空，题型密度最接近考场。</p>
+        <div class="meta"><span class="chip">2,896 词</span><span class="chip">121 单元</span><span class="chip">3,630 题</span><span class="chip grey">约 121 天</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="matrix">
+    <div class="sec-head">
+      <h2>四套课程</h2>
+      <p>每套都配「阅读 + 闯关」，可单独使用</p>
+    </div>
+
+    <div class="grid">
+
+      <article class="card">
+        <div class="top">
+          <h3>500 高频词<small>剧情起步</small></h3>
+          <span class="badge">已完整</span>
+        </div>
+        <p>22 集连续剧情 + 互动查词，目标词嵌在故事里，适合先建立阅读惯性。</p>
+        <div class="nums">
+          <div><b>492</b><span>目标词</span></div>
+          <div><b>22</b><span>集剧情</span></div>
+          <div><b>660</b><span>闯关题</span></div>
+        </div>
+        <div class="btns">
+          <a class="btn primary" href="https://shuzitong585.github.io/kaoyan-500-reader/" target="_blank" rel="noopener">开始阅读</a>
+          <a class="btn ghost" href="https://shuzitong585.github.io/kaoyan-500-quiz/" target="_blank" rel="noopener">去闯关</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="top">
+          <h3>1500 核心词<small>阅读进阶</small></h3>
+          <span class="badge">已完整</span>
+        </div>
+        <p>60 单元原创阅读，每单元 25 词，先读后练，训练在段落里识别与推断词义。</p>
+        <div class="nums">
+          <div><b>1,500</b><span>核心词</span></div>
+          <div><b>60</b><span>单元</span></div>
+          <div><b>1,800</b><span>闯关题</span></div>
+        </div>
+        <div class="btns">
+          <a class="btn primary" href="https://shuzitong585.github.io/kaoyan-1500-reader/" target="_blank" rel="noopener">开始阅读</a>
+          <a class="btn ghost" href="https://shuzitong585.github.io/kaoyan-1500-quiz/" target="_blank" rel="noopener">去闯关</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="top">
+          <h3>2900 核心词<small>仿真冲刺</small></h3>
+          <span class="badge warn">已开放 121 单元</span>
+        </div>
+        <p>121 单元仿真语境阅读，题型最全（阅读理解 / 搭配 / 熟词僻义 / 原文填空），面向冲刺阶段。</p>
+        <div class="nums">
+          <div><b>2,896</b><span>目标词</span></div>
+          <div><b>121</b><span>单元</span></div>
+          <div><b>3,630</b><span>闯关题</span></div>
+        </div>
+        <div class="btns">
+          <a class="btn primary" href="https://shuzitong585.github.io/kaoyan-5500-reader/" target="_blank" rel="noopener">开始阅读</a>
+          <a class="btn ghost" href="https://shuzitong585.github.io/kaoyan-5500-quiz/" target="_blank" rel="noopener">去闯关</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="top">
+          <h3>词根词缀<small>拆解记忆</small></h3>
+          <span class="badge">已完整</span>
+        </div>
+        <p>78 期词根课，1,060 个词条。用「记忆绳」把同根词串成一条线，适合配合前三套使用。</p>
+        <div class="nums">
+          <div><b>1,060</b><span>词条</span></div>
+          <div><b>78</b><span>期</span></div>
+          <div><b>—</b><span>可跨套使用</span></div>
+        </div>
+        <div class="btns">
+          <a class="btn primary" href="https://shuzitong585.github.io/root-series/" target="_blank" rel="noopener">进入词根课</a>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="tip">
+      <b>使用提示：</b>点开任意一套会进入独立站点，用浏览器「返回」即可回到本页；四套的登录与进度各自独立，不互通。
+    </div>
+  </section>
+
+  <section id="notice">
+    <div class="sec-head"><h2>内容说明</h2></div>
+    <div class="notice">
+      <p><b>关于「仿真语境」</b>：2900 核心词（原 5500 系列）的阅读材料为<b>原创撰写</b>，参照考研真题的题材、难度与词频仿写，<b>非真题原文</b>；配套题目用于训练，不代表真题原题。</p>
+      <p><b>关于词量</b>：500 系列去重后 492 词（标称 500）；1500 系列 1,500 词；2900 系列已开放 2,896 词（原标称 5500）。各套词表互有重叠，本页<b>不给出跨套去重后的总词量</b>，避免虚高。</p>
+      <p><b>关于进度</b>：各套成绩与生词保存在本机浏览器，换设备或清缓存不会同步。</p>
+      <ul>
+        <li>建议先用 500 建立习惯，再进 1500 扩阅读，最后用 2900 做冲刺。</li>
+        <li>词根课不设通关门槛，遇到生词随时查。</li>
+        <li>每套都可单独开始，不必等前一套全部完成。</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <p>考研词汇 · 四阶通关 · 合集入口</p>
+  <p>页面数据为源码实测（非估算）；四套课程为独立站点，本页仅作导航与说明。</p>
+</footer>
+
+</body>
+</html>
