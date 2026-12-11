@@ -79,6 +79,19 @@
   .btn.ghost{border:1px solid var(--line);color:var(--brand);background:#fff}
   .btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
 
+  .dgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .dl{display:flex;align-items:center;gap:13px;background:var(--surface);border:1.5px solid var(--line);border-radius:14px;padding:16px 18px;text-decoration:none;color:var(--ink);transition:.18s}
+  .dl:hover{border-color:var(--accent);background:#fffdf9;transform:translateY(-1px);box-shadow:0 6px 18px rgba(31,58,95,.05)}
+  .dl.wide{grid-column:span 2}
+  .dicon{font-size:19px;line-height:1;flex:0 0 auto}
+  .dtext{display:flex;flex-direction:column;gap:2px;min-width:0}
+  .dtext b{font-size:15px;font-weight:700;letter-spacing:.01em}
+  .dtext small{font-size:12px;color:var(--muted)}
+
+  .manifest{columns:3;column-gap:22px;margin-top:16px;font-size:12.5px;color:#7a8792;line-height:2.05}
+  .manifest div{break-inside:avoid}
+  .manifest span{color:#b0b8bf;margin-right:6px}
+
   .notice{background:var(--surface);border:1px dashed #d9cdbb;border-radius:var(--radius);padding:22px 24px;font-size:13.5px;color:var(--muted)}
   .notice b{color:var(--ink)}
   .notice p+p{margin-top:10px}
@@ -94,6 +107,8 @@
   @media (max-width:820px){
     .stats{grid-template-columns:1fr 1fr}
     .grid{grid-template-columns:1fr}
+    .dgrid{grid-template-columns:1fr}
+    .dl.wide{grid-column:span 1}
     .nav a{display:none}
     section{padding:34px 0}
     .hero{padding:40px 0 32px}
@@ -108,6 +123,7 @@
     <nav>
       <a href="#path">学习路径</a>
       <a href="#matrix">四套课程</a>
+      <a href="#download">资料下载</a>
       <a href="#notice">内容说明</a>
     </nav>
   </div>
@@ -248,6 +264,85 @@
 
     <div class="tip">
       <b>使用提示：</b>点开任意一套会进入独立站点，用浏览器「返回」即可回到本页；四套的登录与进度各自独立，不互通。
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="sec-head">
+      <h2>全部资料下载</h2>
+      <p>38 册 PDF + 词根 78 期，按系列打包，可离线打印</p>
+    </div>
+
+    <div class="dgrid">
+      <a class="dl" href="downloads/1500_reading_6books.zip" download="1500_课文精读_6册.zip">
+        <span class="dicon">📄</span>
+        <span class="dtext"><b>下载 1500 课文精读</b><small>6 册 · U01–U60 · 12 MB · 原文+词汇详解</small></span>
+      </a>
+
+      <a class="dl" href="downloads/1500_quiz_6books.zip" download="1500_闯关练习_6册.zip">
+        <span class="dicon">📄</span>
+        <span class="dtext"><b>下载 1500 闯关练习</b><small>6 册 · 1,800 题 · 13 MB · 含答案解析</small></span>
+      </a>
+
+      <a class="dl" href="downloads/2900_reading_13books.zip" download="2900_课文精读_13册.zip">
+        <span class="dicon">📄</span>
+        <span class="dtext"><b>下载 2900 课文精读</b><small>13 册 · U01–UB09 · 27 MB · 原文+词汇详解</small></span>
+      </a>
+
+      <a class="dl" href="downloads/2900_quiz_13books.zip" download="2900_闯关练习_13册.zip">
+        <span class="dicon">📄</span>
+        <span class="dtext"><b>下载 2900 闯关练习</b><small>13 册 · 3,630 题 · 30 MB · 含答案解析</small></span>
+      </a>
+
+      <a class="dl wide" href="downloads/root_78issues.zip" download="词根词缀_78期.zip">
+        <span class="dicon">📄</span>
+        <span class="dtext"><b>下载 词根词缀 78 期</b><small>78 份思维导图 · 1,060 个例词 · 6.6 MB · 可打印</small></span>
+      </a>
+    </div>
+
+    <div class="manifest">
+      <div><span>01</span>1500 课文精读 第01册（U01–U10）</div>
+      <div><span>02</span>1500 课文精读 第02册（U11–U20）</div>
+      <div><span>03</span>1500 课文精读 第03册（U21–U30）</div>
+      <div><span>04</span>1500 课文精读 第04册（U31–U40）</div>
+      <div><span>05</span>1500 课文精读 第05册（U41–U50）</div>
+      <div><span>06</span>1500 课文精读 第06册（U51–U60）</div>
+      <div><span>07</span>1500 闯关练习 第01册（U01–U10）</div>
+      <div><span>08</span>1500 闯关练习 第02册（U11–U20）</div>
+      <div><span>09</span>1500 闯关练习 第03册（U21–U30）</div>
+      <div><span>10</span>1500 闯关练习 第04册（U31–U40）</div>
+      <div><span>11</span>1500 闯关练习 第05册（U41–U50）</div>
+      <div><span>12</span>1500 闯关练习 第06册（U51–U60）</div>
+      <div><span>13</span>2900 课文精读 第01册（U01–U10）</div>
+      <div><span>14</span>2900 课文精读 第02册（U11–U20）</div>
+      <div><span>15</span>2900 课文精读 第03册（U21–U30）</div>
+      <div><span>16</span>2900 课文精读 第04册（U31–U40）</div>
+      <div><span>17</span>2900 课文精读 第05册（U41–U50）</div>
+      <div><span>18</span>2900 课文精读 第06册（U51–U60）</div>
+      <div><span>19</span>2900 课文精读 第07册（U61–U70）</div>
+      <div><span>20</span>2900 课文精读 第08册（U71–U80）</div>
+      <div><span>21</span>2900 课文精读 第09册（U81–U90）</div>
+      <div><span>22</span>2900 课文精读 第10册（U91–U100）</div>
+      <div><span>23</span>2900 课文精读 第11册（U101–U110）</div>
+      <div><span>24</span>2900 课文精读 第12册（U111–UB08）</div>
+      <div><span>25</span>2900 课文精读 第13册（UB09）</div>
+      <div><span>26</span>2900 闯关练习 第01册（U01–U10）</div>
+      <div><span>27</span>2900 闯关练习 第02册（U11–U20）</div>
+      <div><span>28</span>2900 闯关练习 第03册（U21–U30）</div>
+      <div><span>29</span>2900 闯关练习 第04册（U31–U40）</div>
+      <div><span>30</span>2900 闯关练习 第05册（U41–U50）</div>
+      <div><span>31</span>2900 闯关练习 第06册（U51–U60）</div>
+      <div><span>32</span>2900 闯关练习 第07册（U61–U70）</div>
+      <div><span>33</span>2900 闯关练习 第08册（U71–U80）</div>
+      <div><span>34</span>2900 闯关练习 第09册（U81–U90）</div>
+      <div><span>35</span>2900 闯关练习 第10册（U91–U100）</div>
+      <div><span>36</span>2900 闯关练习 第11册（U101–U110）</div>
+      <div><span>37</span>2900 闯关练习 第12册（U111–UB08）</div>
+      <div><span>38</span>2900 闯关练习 第13册（UB09）</div>
+    </div>
+
+    <div class="tip">
+      <b>说明：</b>以上 5 个 ZIP 已含全部 38 册与词根 78 期，无需重复下载；解压后为单册 PDF，A4 可直接打印。单单元 PDF 仍在各站页面内按需下载。
     </div>
   </section>
 
